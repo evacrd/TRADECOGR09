@@ -1,0 +1,14 @@
+11/11/25 18:27
+Estadísticas del proyecto
+
+                  	Segmentos	Palabras	Caracteres (sin espacios)	Caracteres (con espacios)	#Archivos	
+Total:            	      484	    9450	                    53626	                    62870	        1	
+Pendientes:       	      484	    9450	                    53626	                    62870	        1	
+Únicos:           	      451	    9275	                    53280	                    62366	        1	
+Pendientes únicos:	      451	    9275	                    53280	                    62366	        1	
+
+
+Estadísticas por archivo individual:
+
+Nombre de archivo                 	Total de segmentos	Segmentos pendientes	Segmentos únicos	Segmentos únicos pendientes	Total palabras	Palabras pendientes	Palabras únicas	Palabras únicas pendientes	Total caracteres (sin espacios)	Caracteres pendientes (sin espacios)	Caracteres únicos (sin espacios)	Caracteres únicos pendientes (sin espacios)	Total Caracteres (con espacios)	Caracteres pendientes (con espacios)	Caracteres únicos (con espacios)	Caracteres únicos pendientes (con espacios)	
+texto del trabajo en grupo eco.txt	               484	                 484	             451	                        451	          9450	               9450	           9275	                      9275	                          53626	                               53626	                           53280	                                      53280	                          62870	                               62870	                           62366	                                      62366	
